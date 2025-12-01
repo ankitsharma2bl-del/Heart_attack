@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Heart Disease Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>❤️ Heart Disease Prediction</h2>
+        <form action="/predict" method="post">
+
+            <input type="number" name="HighBP" placeholder="HighBP (0/1)" required>
+            <input type="number" name="HighChol" placeholder="HighChol (0/1)" required>
+            <input type="number" name="CholCheck" placeholder="CholCheck (0/1)" required>
+            <input type="number" name="BMI" placeholder="BMI" required>
+            <input type="number" name="Smoker" placeholder="Smoker (0/1)" required>
+            <input type="number" name="Stroke" placeholder="Stroke (0/1)" required>
+            <input type="number" name="Diabetes" placeholder="Diabetes (0/1)" required>
+            <input type="number" name="PhysActivity" placeholder="PhysActivity (0/1)" required>
+            <input type="number" name="HvyAlcoholConsump" placeholder="AlcoholHigh (0/1)" required>
+            <input type="number" name="MentHlth" placeholder="Mental Health score" required>
+            <input type="number" name="PhysHlth" placeholder="Physical Health score" required>
+            <input type="number" name="Sex" placeholder="Sex (0=F,1=M)" required>
+            <input type="number" name="Age" placeholder="Age" required>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if result %}
+        <h3 class="result">{{ result }}</h3>
+        {% endif %}
+    </div>
+</body>
+</html>
